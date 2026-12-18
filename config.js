@@ -19,8 +19,8 @@
 window.BDAY_CONFIG = {
 
   /* ---------- 1. Who it's for --------------------------------------------- */
-  name: "Dhayana Priya",        // her name, the way you'd write it in a sentence
-  nickname: "Dhayana",      // what you call her. "" = use her name instead
+  name: "Dhyana Priya",        // her name, the way you'd write it in a sentence
+  nickname: "Dhyana",      // what you call her. "" = use her name instead
   lights: "",            // what the sign spells at the big moment.
                          // "" = her name. Up to 20 letters; spaces allowed.
                          // Examples: "BAABYY", "HBD BABY". Two words can wrap to two lines.
