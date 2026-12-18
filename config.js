@@ -132,6 +132,9 @@ does not have an expiry date
 but lasts a lifetime.
 
 A small gift from my side
+Thank you for veiwing it .
+Any mistakes in this website
+pls ignore
 -Hemanth Sai
 `,
 
